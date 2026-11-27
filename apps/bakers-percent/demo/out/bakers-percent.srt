@@ -1,0 +1,87 @@
+1
+00:00:03,200 --> 00:00:06,625
+Multiplying a holiday cookie recipe by twelve for
+
+2
+00:00:06,625 --> 00:00:09,840
+the fair usually ruins the salt and leavening.
+
+3
+00:00:10,290 --> 00:00:14,579
+Baker's Percent stores every formula against flour at one
+
+4
+00:00:14,579 --> 00:00:18,190
+hundred percent inside a live glass mixing bowl.
+
+5
+00:00:18,640 --> 00:00:21,913
+On the left, the flour gauge anchors every layer
+
+6
+00:00:21,913 --> 00:00:24,300
+so you can read ratios at a glance.
+
+7
+00:00:25,291 --> 00:00:29,074
+Switch to the Linear versus adjusted lens to inspect
+
+8
+00:00:29,074 --> 00:00:32,421
+how sublinear rules tame salt and baking soda.
+
+9
+00:00:32,871 --> 00:00:37,301
+The Today panel ranks planned batches, untested scales above
+
+10
+00:00:37,301 --> 00:00:41,141
+four times, and rounding errors above three percent.
+
+11
+00:00:41,591 --> 00:00:46,654
+Selecting the ten-times ginger snaps batch swells the bowl, draws
+
+12
+00:00:46,654 --> 00:00:50,471
+naive ghost lines, and flags test at scale first.
+
+13
+00:00:51,284 --> 00:00:55,419
+When a spice line exceeds three percent rounding error, the
+
+14
+00:00:55,419 --> 00:00:59,554
+bowl notches that layer and offers the nearest safe factor.
+
+15
+00:01:00,004 --> 00:01:04,106
+Switching View-As between Head baker and Baker scopes
+
+16
+00:01:04,106 --> 00:01:07,124
+the bench to house recipes or your own.
+
+17
+00:01:07,925 --> 00:01:12,292
+In the Pan drawer, converting a twenty centimetre round tin to
+
+18
+00:01:12,292 --> 00:01:17,785
+a twenty-three by thirty-three slab computes two point four two automatically.
+
+19
+00:01:18,235 --> 00:01:21,653
+Applying that ratio updates the bowl and the printable
+
+20
+00:01:21,653 --> 00:01:25,325
+Scale sheet with pre-weigh bags and identical gram totals.
+
+21
+00:01:25,775 --> 00:01:29,837
+Head bakers sign off tested formulas on the Recipe card
+
+22
+00:01:29,837 --> 00:01:33,235
+so every fair batch bakes like the first tray.
